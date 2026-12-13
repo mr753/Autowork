@@ -1,0 +1,6 @@
+file '/data/data/com.termux/files/home/misi/tmp/s0.mp4'
+file '/data/data/com.termux/files/home/misi/tmp/s1.mp4'
+file '/data/data/com.termux/files/home/misi/tmp/s2.mp4'
+file '/data/data/com.termux/files/home/misi/tmp/s3.mp4'
+file '/data/data/com.termux/files/home/misi/tmp/s4.mp4'
+file '/data/data/com.termux/files/home/misi/tmp/s5.mp4'

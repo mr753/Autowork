@@ -1,3 +1,7 @@
-hasil/
-tmp/
-bahan/
+node_modules/
+venv/
+__pycache__/
+.env
+*.zip
+*.tar.gz
+*.deb
