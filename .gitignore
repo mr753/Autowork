@@ -5,3 +5,8 @@ __pycache__/
 *.zip
 *.tar.gz
 *.deb
+hasil/
+tmp/
+bahan/
+*.mp4
+*.mp3

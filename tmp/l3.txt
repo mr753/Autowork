@@ -1,3 +1,0 @@
-file '/data/data/com.termux/files/home/misi/tmp/sh3_0.mp4'
-file '/data/data/com.termux/files/home/misi/tmp/sh3_1.mp4'
-file '/data/data/com.termux/files/home/misi/tmp/sh3_2.mp4'
